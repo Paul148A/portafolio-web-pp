@@ -21,14 +21,14 @@ const About = () => {
     .filter((s) => s.length).length;
 
   return (
-    <Main title="About" description="Learn about Michael D'Angelo">
+    <Main title="About" description="Aprende acerca de Paul Ponce">
       <article className="post markdown" id="about">
         <header>
           <div className="title">
             <h2>
-              <Link to="/about">About Me</Link>
+              <Link to="/about">Acerca de mi</Link>
             </h2>
-            <p>(in about {count} words)</p>
+            <p>(en {count} palabras)</p>
           </div>
         </header>
         <Markdown>{markdown}</Markdown>

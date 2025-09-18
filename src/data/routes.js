@@ -1,27 +1,27 @@
 const routes = [
   {
     index: true,
-    label: "Michael D'Angelo",
+    label: 'Paul Ponce',
     path: '/',
   },
   {
-    label: 'About',
+    label: 'Acerca de mi',
     path: '/about',
   },
   {
-    label: 'Resume',
+    label: 'Resumen',
     path: '/resume',
   },
   {
-    label: 'Projects',
+    label: 'Proyectos',
     path: '/projects',
   },
   {
-    label: 'Stats',
+    label: 'Estadísticas',
     path: '/stats',
   },
   {
-    label: 'Contact',
+    label: 'Contacto',
     path: '/contact',
   },
 ];

@@ -9,18 +9,17 @@ import Site from '../components/Stats/Site';
 const Stats = () => (
   <Main
     title="Stats"
-    description="Some statistics about Michael D'Angelo and mldangelo.com"
+    description="Algunas estadísticas sobre mi y de este sitio web."
   >
     <article className="post" id="stats">
       <header>
         <div className="title">
           <h2>
-            <Link to="/stats">Stats</Link>
+            <Link to="/stats">Estadísticas</Link>
           </h2>
         </div>
       </header>
       <Personal />
-      <Site />
     </article>
   </Main>
 );

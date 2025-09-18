@@ -6,7 +6,7 @@ import SkillBar from './Skills/SkillBar';
 
 const Skills = ({ skills, categories }) => {
   const initialButtons = Object.fromEntries(
-    [['All', false]].concat(categories.map(({ name }) => [name, false])),
+    [['Todos', false]].concat(categories.map(({ name }) => [name, false])),
   );
 
   const [buttons, setButtons] = useState(initialButtons);
@@ -29,7 +29,7 @@ const Skills = ({ skills, categories }) => {
     // search for true active categories
     const actCat = Object.keys(buttons).reduce(
       (cat, key) => (buttons[key] ? key : cat),
-      'All',
+      'Todos',
     );
 
     const comparator = (a, b) => {
@@ -45,7 +45,7 @@ const Skills = ({ skills, categories }) => {
 
     return skills
       .sort(comparator)
-      .filter((skill) => actCat === 'All' || skill.category.includes(actCat))
+      .filter((skill) => actCat === 'Todos' || skill.category.includes(actCat))
       .map((skill) => (
         <SkillBar categories={categories} data={skill} key={skill.title} />
       ));
@@ -62,12 +62,16 @@ const Skills = ({ skills, categories }) => {
 
   return (
     <div className="skills">
-      <div className="link-to" id="skills" />
+      <div className="link-to" id="habilidades" />
       <div className="title">
-        <h3>Skills</h3>
+        <h3>Habilidades</h3>
         <p>
-          Note: I think these sections are silly, but everyone seems to have
-          one. Here is a *mostly* honest overview of my skills.
+          Este es el resumen mas honesto acerca de mis habilidades técnicas. La
+          competencia es auto-evaluada y categorizada por mí mismo. Hago mi mejor
+          esfuerzo para mantener esto actualizado y preciso.
+
+          Puedes hacer click en los botones para filtrar las habilidades por
+          categoría.
         </p>
       </div>
       <div className="skill-button-container">{getButtons()}</div>

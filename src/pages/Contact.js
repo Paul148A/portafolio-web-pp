@@ -19,7 +19,7 @@ const Contact = () => (
         </div>
       </header>
       <div className="email-at">
-        <p>Feel free to get in touch. You can email me at: </p>
+        <p>Sientete libre de ponerte en contacto conmigo en cualquier momento, puedes enviarme un correo a:</p>
         <EmailLink />
       </div>
       <ContactIcons />

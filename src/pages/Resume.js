@@ -16,11 +16,11 @@ import { skills, categories } from '../data/resume/skills';
 
 // NOTE: sections are displayed in order defined.
 const sections = {
-  Education: () => <Education data={degrees} />,
-  Experience: () => <Experience data={work} />,
-  Skills: () => <Skills skills={skills} categories={categories} />,
-  Courses: () => <Courses data={courses} />,
-  References: () => <References />,
+  Educación: () => <Education data={degrees} />,
+  Experiencia: () => <Experience data={work} />,
+  Habilidades: () => <Skills skills={skills} categories={categories} />,
+  Cursos: () => <Courses data={courses} />,
+  Referencias: () => <References />,
 };
 
 const Resume = () => (
@@ -32,7 +32,7 @@ const Resume = () => (
       <header>
         <div className="title">
           <h2>
-            <Link to="resume">Resume</Link>
+            <Link to="resume">Resumen</Link>
           </h2>
           <div className="link-container">
             {Object.keys(sections).map((sec) => (

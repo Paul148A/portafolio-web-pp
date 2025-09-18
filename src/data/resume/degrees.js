@@ -1,15 +1,21 @@
 const degrees = [
   {
-    school: 'Stanford University',
-    degree: 'M.S. Computational and Mathematical Engineering',
-    link: 'https://stanford.edu',
-    year: 2016,
+    school: 'Colegio Fiscal Gonzalo Zaldumbide',
+    degree: 'Bachiller General Unificado',
+    link: 'https://colegiogonzaldumbide.blogspot.com',
+    year: 2017,
   },
   {
-    school: 'University at Buffalo',
-    degree: 'B.S. Electrical Engineering, Computer Engineering',
-    link: 'https://buffalo.edu',
-    year: 2012,
+    school: 'Instituto Superior Tecnológico Yavirac',
+    degree: 'Tecnología Superior en Desarrollo de Software',
+    link: 'https://yavirac.edu.ec',
+    year: 2020,
+  },
+  {
+    school: 'Universidad Iberoamericana del Ecuador UNIB.E',
+    degree: 'Ingenieria en Desarrollo de Software y Sistemas de Información',
+    link: 'https://unibe.edu.ec/',
+    year: 2025,
   },
 ];
 

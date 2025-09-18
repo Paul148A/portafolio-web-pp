@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 import Main from '../layouts/Main';
 
-import Cell from '../components/Projects/Cell';
+import {Cell} from '../components/Projects/Cell';
 import data from '../data/projects';
 
 const Projects = () => (
@@ -12,9 +12,9 @@ const Projects = () => (
       <header>
         <div className="title">
           <h2>
-            <Link to="/projects">Projects</Link>
+            <Link to="/projects">Proyectos</Link>
           </h2>
-          <p>A selection of projects that I&apos;m not too ashamed of</p>
+          <p>Esta es una lista de proyectos de los que estoy orgulloso de haber desarrollado</p>
         </div>
       </header>
       {data.map((project) => (

@@ -1,92 +1,42 @@
-# Intro
+# Introducción
 
-I am the co-founder and CTO of [Promptfoo](https://promptfoo.dev), where we're building open-source tools to evaluate, find, and fix vulnerabilities in LLMs. Before Promptfoo, I was the VP of Engineering at [SmileID](https://www.usesmileid.com), where I led the development of tools that have helped over 170 million people in Africa gain access to financial services. I also co-founded [Arthena](https://arthena.com) and [Matroid](https://matroid.com).
+Soy desarrollador de software especializado en la creación de aplicaciones web con diseños fáciles de usar e intuitivos, tengo experiencia codificando con distintos lenguajes de programación como: JavaScript/TypeScript, React.Js, C#, PHP, entre los principales que domino muy bien. En cada aplicación o página web que desarrollo me gusta usar buenas prácticas para que el código sea escalable y flexible.
+Me apasiona mucho lo que hago, se puede decir que soy un poco perfeccionista porque me gusta que cualquier actividad que realice cumpla con los más altos estándares. El trabajo en equipo es una pieza fundamental que considero que todas las instituciones deben tener, es por eso que tengo la capacidad de adaptarme en varios entornos y convivir fácilmente en cualquier equipo de desarrollo.
 
-In my spare time, I enjoy investing in people and ideas through a [small venture fund](https://skepticalinvestments.biz), focusing on projects with high social impact. If you think I can be helpful to you or your cause, or if you're interested in collaborating, feel free to get in touch.
+# Algo de historia
 
-# Some History
+- Desde mi estancia en el colegio siempre me ha llamado la atención el mundo de las computadoras y todo su funcionamiento que involucra, todos los días me hacia la misma pregunta ¿Cómo podría crear mi propia aplicación?
+- Me esforcé mucho para acceder a la educación superior, en el examen de admisión logré un puntaje satisfactorio, lo que me alcanzo para acceder a carreras como la se sistemas de información y desarrollo de software, decidí irme por el camino del desarrollo debido a que es el que más me ha estado interesando durante varios años.
+- Tuve la oportunidad de entrar al Instituto Superior Tecnológico Yavirac en donde en primeras instancias no conocía mucho sobre el tema del desarrollo, sin embargo, la ambición por crear algo grande siempre fue una gran motivación.
+- El mudo de la programación resulto ser bastante grande y mientras más conocimiento adquiría más me daba cuenta que me faltaba mucho por aprender, es por eso que desde un principio me enfocaba en completar cursos como [FreeCodeCamp](https://www.freecodecamp.org), [W3Schools](https://www.w3schools.com), los mismos que fueron de mucha ayuda durante toda mi estancia en el instituto.
+- Muchos de los sistemas o programas que desarrolle en el instituto fueron con ayuda videos tutoriales y sentía que no estaba desarrollando por mí mismo, es por eso que mi primer sistema desarrollado desde cero solamente con la documentación disponible en internet fue un CRUD validado con PHP y JavaScript, a simple vista no era gran cosa, pero significó mucho para mí, ya que, logre alcanzar un nuevo nivel de conocimiento.
+- A medida que avanzaban los semestres, surgían varios términos nuevos relacionados con las tecnologías de la información, yo no quería quedarme sin saber un poco más al respecto por lo que siempre recurría a revisar varios blogs respecto a dichos temas.
+- Durante cada semestre en el instituto debía cumplir con 2 meses de pasantías en diversas empresas, en ese entonces me di cuenta de que cada empresa es un mundo totalmente distinto, los colaboradores de dichas empresas se especializaban en ciertas áreas de la tecnología y desempeñaban un papel estratégico en sus respectivos puestos. Me pareció fantástico porque gracias a muchos tutores pude expandir mis conocimientos a lenguajes y herramientas que no había conocido antes.
+- A los 21 años y con el apoyo de mis padres logré entrar a la universidad para seguir preparándome para la vida, no lo voy a negar, estaba un poco nervioso aunque siempre tenía motivaciones para seguir adelante y afrontar diversos obstáculos.
+- Durante mucho tiempo infravaloraba la herramienta Docker, mis compañeros y docentes siempre me decían que Docker era una herramienta bastante útil para cada sistema informático. Al final del día resultó ser totalmente cierto y me di cuenta de que varias de mis aplicaciones que he creado podían ser manejadas y subidas a producción de una mejor manera.
+- Aunque la universidad y el trabajo me mantenían muy ocupado en ese entonces, las ganas de aprender siempre estuvieron presentes, así que decidí ingresar a un curso de [Creación de Web Apis Restful con .Net](<https://www.udemy.com/course/construyendo-web-apis-restful-con-aspnet-core>). Era un mundo totalmente nuevo por aprender y eso solo alimentaba mi motivación.
+- A los 22 años, tomé la materia de programación en la nube y aprendí varios temas generales de AWS (Amazon Web Services), la nube de Amazon tiene bastantes beneficios que los desarrolladores pueden utilizar para que sus aplicaciones tengan más alcance y sean más robustas. Si bien es cierto que en la universidad me enseñaron lo básico, fue suficiente para que yo me proponga un nuevo reto a futuro, obtener certificaciones oficiales en AWS.
 
-- My parents put a computer in my bedroom in 1993 when I was 3. It was an old Tandy that ran MS-DOS. My favorite games were Street Rod 2, Wolfenstein 3D, and Tom and Jerry. It had a mechanical keyboard and a turbo button. To this day, I still don't know what pressing the turbo button really did.
-- We subscribed to AOL in 1995. I still remember installing it from a floppy disk onto our brand-new Packard Bell. It took years for me to send my first email.
-- In the summer of 1996, my uncle purchased [MegaRace](https://en.wikipedia.org/wiki/MegaRace) from [Media Play](https://en.wikipedia.org/wiki/Media_Play) and installed it on my mom's work computer. I might have endangered her business by using her computer too much.
-- At 7, I discovered the mini-games hidden in Microsoft Office. I also beat Minesweeper on expert for the first time.
-- At 8, my parents bought me a Sony Mavica MVC-FD71 digital camera after I stole their SLR one too many times. It could fit 10 images to a floppy disk at a 0.3MP resolution. I still have it, and it still works. I've been taking photographs ever since, now with a Nikon D750, D800, and occasionally with a Mamiya 6II.
-- At 10, I built my first website with Microsoft FrontPage on our Pentium III [Gateway](https://en.wikipedia.org/wiki/Gateway,_Inc.). My website was terrible.
-- I was 11 when I built my first [Tesla Coil](https://en.wikipedia.org/wiki/Tesla_coil) (without my parents' permission). Over the next few years, I built several more, including one of the first audio modulated coils and one of the first DRSSTCs.
-- When I was 12, I set the all-time high record at my local laser tag facility by reverse engineering the charging station and weapon protocols with a photo-resistor, micro-cassette recorder, and a lot of patience. I was unstoppable.
-- At 13, I went to space camp and fell in love. I went back two more times and promised myself that I'd work in space. I've since helped build three generations of satellites and have contributed to two more.
-- At 14, I was almost expelled for finding a backdoor into my high school's file server and telling everyone but the faculty members about it. Later that year, I figured out how to turn off the internet firewall by editing system registry keys. I anonymously shared my work months later.
-- At 16, I participated in a foreign exchange program in Dortmund, Germany. Since then, I've gone back almost every year.
-- 14 - 17, I played a lot of video games. My favorites included Counter-Strike Source, Command and Conquer 3, Halo 2, and Age of Empires II.
-- At 18, in the summer before college, my friends and I started playing [Muggle Quidditch](<https://en.wikipedia.org/wiki/Quidditch_(sport)>). We went on to start over 8 teams in the [International Quidditch Association](https://en.wikipedia.org/wiki/International_Quidditch_Association), including the [Buffalo Quidditch Society](https://www.facebook.com/buffaloquidditch/). At our height, we were ranked third in the IQA. Although I don't play anymore, you can still see pictures of me holding a broom while wearing a chess camp t-shirt on Facebook.
-- At 19, I took my first graduate course and published my first academic paper.
-- At 20, I co-authored a grant to build a satellite and managed a 60+ person team for the next two years. You can read more about that [here](https://ubnl.space/glados/).
+Puedes preguntarme de muchas otras cosas interesantes sobre mi en persona :).
 
-Ask me in person for other stories that I'm afraid to share with the internet.
+# Gustos personales
 
-# I Like
+- Basketball
+- Caminar
+- El universo y sus estrellas
+- Futbol (verlo mas no practicarlo :p)
+- Call of Duty
+- Aprendizaje diario
+- Objetos nuevos
+- Simetria
+- Perfección
+- Gomitas
 
-- Running
-- Skiing
-- Sailing and the sea
-- Space
-- Summer
-- [Books](https://www.goodreads.com/mdangelo)
-- Colored pencils ([Faber-Castell Polychromos](https://www.faber-castell.com/products/art-and-graphic/polychromos))
-- Podcasts ([The Daily](https://www.nytimes.com/column/the-daily), [The Ezra Klein Show](https://www.nytimes.com/column/ezra-klein-podcast), [Planet Money](https://www.npr.org/sections/money/), [The Indicator](https://www.npr.org/podcasts/510325/the-indicator-from-planet-money), [This American Life](https://www.thisamericanlife.org/), [99% Invisible](https://99percentinvisible.org/episodes/), [The Economist](http://radio.economist.com/), [Radiolab](https://www.wnycstudios.org/shows/radiolab), [Hidden Brain](https://www.npr.org/series/423302056/hidden-brain), [Inquiring Minds](https://inquiring.show), and others)
-- [Good design](/)
-- [Photography](https://instagram.com/dangelosaurus)
+# Sueño con
 
-# Travel / Geography
+- Mejorar cada día.
+- Especializarme en AWS.
+- Viajar a distintos países.
+- Motivar y estar motivado
 
-- I am originally from Buffalo, New York. I have since lived in Palo Alto, Mountain View, San Francisco, Seattle, and New York City.
-- I've been to approximately 50 countries, some of which I have forgotten, many of which I would like to revisit.
-- In 2016, I visited Canada, Ethiopia, Austria, Germany, Belgium, Ireland, Northern Ireland, Italy, Romania, Sweden, Norway, Svalbard, Panama, Costa Rica, Uganda, Japan, and the UAE, mostly in that order.
-- In 2017, I visited Canada, Japan, Denmark, Germany, Sweden, Estonia, Russia, the Netherlands, Belgium, the U.K., Spain, Iceland, France, Switzerland, Ethiopia, and Luxembourg.
-- In 2018, I visited Canada, France, Italy, Israel, and the U.K.
-- In 2019, I visited Canada, England, France, and Switzerland.
-- In 2020, I traveled barely 20 blocks. I stayed in New York and remodeled an apartment.
-- In 2021, I continued remodeling an apartment.
-- In 2022, I switched jobs and visited the UK, France, Greece, Belgium, Luxembourg, Germany, and Kenya.
-- In 2023, I visited France, the UK, Ireland, and Rwanda.
-- I am an Oregon Trail II enthusiast.
-
-# Fun Facts
-
-- I have a list of thousands of ideas, like creating matching bow ties for cats and humans.
-- I almost always have a sketchbook with me and a [01 Sakura Pigma Micron Pen](https://www.sakuraofamerica.com/product/pigma-micron/).
-- I can't locate every country on a map.
-- I operate a [small angel fund](http://skepticalinvestments.biz/) with terrible returns.
-- I break about 30 traffic laws on a skateboard or [bicycle](https://www.citibikenyc.com/) every single day.
-- I stack-rank coffee shops, restaurants, and every dog I see in New York.
-- I added this page because many people complained that my site was just my resume.
-
-# I Dream Of
-
-- Inspiring and feeling inspired.
-- Enabling a brighter future for everyone, regardless of political or socioeconomic status.
-- Treating every individual with genuine kindness and respect.
-- Staying curious.
-- Continually improving.
-- You not checking the commit history for earlier drafts of this file.
-
-# Websites from People I Admire
-
-- [Alex Peysakhovich](http://alexpeys.github.io/)
-- [Chris Lengerich](http://www.chrislengerich.com/)
-- [Chris Saad](https://www.chrissaad.com/)
-- [Duncan Tomlin](http://duncantomlin.com/)
-- [Ed Kearney](https://edkearney.com/)
-- [Hawley Moore](http://hawleymoore.com/)
-- [Holman Gao](https://golmansax.com/)
-- [Ian Webster](http://ianww.com/)
-- [Johanna Flato](https://www.johannaflato.com/)
-- [Judy Mou](http://www.judymou.com/)
-- [Judy Suh](https://www.judysuh.com/)
-- [Kristina Monakhova](https://kristinamonakhova.com/)
-- [Noah Trueblood](http://notrueblood.com/)
-- [Ruoxi Wang](http://ruoxiw.com/)
-- [Tom Sachs](https://www.tomsachs.org/)
-- [Will Holley](https://willholley.com/)
-
-If we are friends and you feel like you belong on this list, you're probably right. Submit a PR, or ask me, and I'll add you.
+Wow!, gracias por leer hasta aquí, agradezco la atención que prestaste al leer sobre mi.
