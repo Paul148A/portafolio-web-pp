@@ -66,7 +66,7 @@ const Skills = ({ skills, categories }) => {
       <div className="title">
         <h3>Habilidades</h3>
         <p>
-          Este es el resumen mas honesto acerca de mis habilidades técnicas. La
+          Este es el resumen más honesto acerca de mis habilidades técnicas. La
           competencia es auto-evaluada y categorizada por mí mismo. Hago mi mejor
           esfuerzo para mantener esto actualizado y preciso.
 

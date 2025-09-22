@@ -26,7 +26,7 @@ const sections = {
 const Resume = () => (
   <Main
     title="Resume"
-    description="Michael D'Angelo's Resume. Smile Identity, Arthena, Matroid, YC, Skeptical Investments, Stanford ICME, Planet, and Facebook."
+    description="Resumen de Paul Ponce, Aterrizar Global, Ministerio de Turismo del Ecuador, Grupo 360, Desarrollador de software, Ingeniero en desarrollo de software."
   >
     <article className="post" id="resume">
       <header>

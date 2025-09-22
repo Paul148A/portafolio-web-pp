@@ -18,9 +18,9 @@ const work = [
     url: 'https://aterrizarglobal.com',
     startDate: 'Septiembre 2021',
     endDate: 'Marzo 2022',
-    summary: 'Aterrizar Global es una corporación dedicada a ofrecer paquetes turisticos y asesorias de visado a la población de todo el Ecuador.',
+    summary: 'Aterrizar Global es una corporación dedicada a ofrecer paquetes turísticos y asesorías de visado a la población de todo el Ecuador.',
     highlights: [
-      'Forme parte del departamento de TICS donde desempeñé el rol de gestor de calidad de equipos informáticos y desarrollador de software.',
+      'Formé parte del departamento de TICS donde desempeñé el rol de gestor de calidad de equipos informáticos ademas de ofrecer servicios como desarrollador Full-Stack',
       'Participé en el desarrollo de un E-commerce orientado a la gestión de productos de un supermercado.',
     ],
   },
@@ -32,13 +32,13 @@ const work = [
     endDate: 'Septiembre 2023',
     summary: `El departamento de tecnologías de la información del Ministerio de Turismo del Ecuador se encarga de
     realizar, desarrollar e implementar sistemas informáticos que ayuden a instituciones de diversidad y cultura nacional,
-    así como tambien, transforma e innova nuevas soluciones de planificación con herramientas modernas y seguras.`,
+    así como también, transforma e innova nuevas soluciones de planificación con herramientas modernas y seguras.`,
     highlights: [
-      'Encargado de la migración de una base de datos relacional estandarizada usando TypeORM y PostgresSQL.',
+      'Encargado de la migración de una base de datos relacional estandarizada usando TypeORM y PostgreSQL.',
       'Establecer un algoritmo de autenticación y autorización usando JWT',
-      'Implementar interfaces de tipado para un correcto orden y estructura de datos usando Typescript.',
+      'Implementar interfaces de tipado para un correcto orden y estructura de datos usando TypeScript.',
       'Implementar la funcionalidad de importar y exportar diversos datos procesados a un formato Excel.',
-      'Procesamiento de PDFs y manejo de codigos QR.',
+      'Procesamiento de PDFs y manejo de códigos QR.',
     ],
   },
   {
@@ -51,10 +51,10 @@ const work = [
     para garantizar el crecimiento de empresas pequeñas y medianas en el Ecuador.`,
     highlights: [
       'Creación y mantenimiento de flujos automatizados de Power Automate.',
-      'Desarrollo de componentes web utilizando Sharepoint Framework (SPFx) y React.js.',
+      'Desarrollo de componentes web utilizando SharePoint Framework (SPFx) y React.js.',
       'Implementación de actualizaciones en componentes web existentes para mejorar su funcionalidad y rendimiento.',
       'Manejo y estandarización de las Listas de Sharepoint para que se orquesten con diferentes aplicaciones de Microsoft 365.',
-      'Desarrollo e implementación de un procedimiento almacenado en SQLServer para la automatización de la gestion de colaboradores.',
+      'Desarrollo e implementación de un procedimiento almacenado en SQL Server para la automatización de la gestión de colaboradores.',
     ],
   },
 ];

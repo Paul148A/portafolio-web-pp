@@ -1,7 +1,7 @@
 const degrees = [
   {
     school: 'Colegio Fiscal Gonzalo Zaldumbide',
-    degree: 'Bachiller General Unificado',
+    degree: 'Bachillerato General Unificado',
     link: 'https://colegiogonzaldumbide.blogspot.com',
     year: 2017,
   },
@@ -13,7 +13,7 @@ const degrees = [
   },
   {
     school: 'Universidad Iberoamericana del Ecuador UNIB.E',
-    degree: 'Ingenieria en Desarrollo de Software y Sistemas de Información',
+    degree: 'Ingeniería en Desarrollo de Software y Sistemas de Información',
     link: 'https://unibe.edu.ec/',
     year: 2025,
   },

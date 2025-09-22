@@ -24,10 +24,10 @@ const Index = () => (
       <p>
         {' '}
         Bienvenido a mi sitio web personal, conoce un poco más{' '}
-        <Link to="/about">acerca de mi</Link>, o tambien puedes revisar algunas cosas relevantes como mi{' '}
+        <Link to="/about">acerca de mi</Link>, o también puedes revisar algunas cosas relevantes como mi{' '}
         <Link to="/resume">resumen</Link>, <Link to="/projects">proyectos</Link>,{' '}
-        mira tambien <Link to="/stats">datos adicionales</Link>, o{' '}
-        <Link to="/contact">contactame</Link>.
+        mira también <Link to="/stats">datos adicionales</Link>, o{' '}
+        <Link to="/contact">contáctame</Link>.
       </p>
     </article>
   </Main>

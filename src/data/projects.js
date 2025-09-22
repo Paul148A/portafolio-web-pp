@@ -18,10 +18,10 @@ const data = [
         <strong>E-commerce</strong> con carrito de compras, pasarela de pagos, sistema de facturación electrónica
       </>,
       <>
-        Integración de Api de <strong>Paypal</strong> para el manejo de pagos electronicos
+        Integración de <strong>Api de Paypal</strong> para el manejo de pagos electrónicos
       </>,
       <>
-        Diseño modular y responsivo, facil de escalar
+        Diseño modular y responsivo, fácil de escalar
       </>,
       <>
         Sistema <strong>multi-rol</strong> (administrador, vendedor, cliente)
@@ -47,7 +47,7 @@ const data = [
     intro: 'Sistema web responsive orientado a la planificación y ejecución operativa anual de actividades y sub-actividades de diferentes instituciones, con gestión presupuestaria y sistema de reportes.',
     desc: [
       <>
-        <strong>Herramientas utilizadas:</strong> Angular, NestJS, Postgres, Laragon, Docker, TypeORM, JWT, Swagger, PrimeNG, GitHub, VSCode, faker, mailtrap.
+        <strong>Herramientas utilizadas:</strong> Angular, NestJS, PostgreSQL, Laragon, Docker, TypeORM, JWT, Swagger, PrimeNG, GitHub, VSCode, faker, mailtrap.
       </>,
       <>
         Creación de APIs 100% <strong>RESTful</strong> y documentadas con <strong>Swagger</strong>
@@ -80,16 +80,16 @@ const data = [
       
     ],
     date: 'Julio 2025',
-    intro: 'Aplicativo web de gestión de expedientes electronicos de los estudiantes de grado para la Universidad Iberoamericana del Ecuador UNIB.E',
+    intro: 'Aplicativo web de gestión de expedientes electrónicos de los estudiantes de grado para la Universidad Iberoamericana del Ecuador (UNIB.E)',
     desc: [
       <>
-        <strong>Herramientas utilizadas:</strong> Vite/ReactJS - Typescript, NestJS, Postgres, Docker, JWT, MUI, Github, Node-Mailer, TypeORM, API-REST. 
+        <strong>Herramientas utilizadas:</strong> Vite/ReactJS - TypeScript, NestJS, PostgreSQL, Docker, JWT, MUI, GitHub, Nodemailer, TypeORM, API RESTful. 
       </>,
       <>
-        Manejo y gestion de documentos PDF y algoritmo de nombramiento por <strong>códigos únicos referenciales</strong>.
+        Manejo y gestión de documentos PDF y algoritmo de nombramiento por <strong>códigos únicos referenciales</strong>.
       </>,
       <>
-        CI y CD con <strong>GitHub Actions</strong> y despliegue en <strong>Docker</strong>
+        CI/CD con <strong>GitHub Actions</strong> y despliegue en <strong>Docker</strong>
       </>,
       <>
         Arquitectura <strong>Cliente-Servidor</strong> con autenticación y autorización mediante <strong>JWT</strong>

@@ -22,7 +22,7 @@ const SideBar = () => (
     <section className="blurb">
       <h2>Un poco acerca de mi</h2>
       <p>
-        Hola! mi nombre es Paul. Soy especialista en desarrollo de aplicaciones web/moviles
+        !Hola! mi nombre es Paul. Soy especialista en desarrollo de aplicaciones web/móviles
         con un título de Ingeniería en Desarrollo de Software y Sistemas de Información de
         la Universidad Iberoamericana del Ecuador <a href="https://unibe.edu.ec">UNIB.E</a>.
       </p>
